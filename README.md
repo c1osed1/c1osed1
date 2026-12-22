@@ -1,7 +1,7 @@
 # qsoul
 
 Разработчик из Москвы. Делаю веб, мобильные приложения и нативные штуки для macOS.
-Днём — продукты в **LANGAME Labs**, ночью — Swift, туннели и всякие эксперименты.
+Пишу на Swift, TypeScript и Go, люблю туннели и всякие эксперименты.
 
 [![Telegram](https://img.shields.io/badge/Telegram-@qsoulmain-26A5E4?style=flat-square&logo=telegram&logoColor=white)](https://t.me/qsoulmain)
 
@@ -9,7 +9,7 @@
 
 ### Сейчас
 
-- Продуктовая разработка в LANGAME Labs: React, TypeScript API, мобильное приложение (приватно)
+- Продуктовая разработка: React, TypeScript API, мобильные приложения (приватно)
 - Нативные macOS-утилиты на Swift
 - Сетевые эксперименты на Go
 
