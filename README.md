@@ -46,6 +46,12 @@
 | [**LanSearch**](https://github.com/c1osed1/LanSearch) | Расширение для браузера |
 | [**meme10**](https://github.com/c1osed1/meme10) | Мемный рабочий стол Windows XP |
 
+---
+
+### Open source
+
+**[Telegram для macOS](https://github.com/TelegramMessenger/telegram-macos)** — [19 смёрженных PR](https://github.com/TelegramMessenger/telegram-macos/pulls?q=is%3Apr+author%3Ac1osed1+is%3Amerged): детекция дат и ссылок, парсинг HLS-плейлистов, истории, окна звонков и PiP, рефакторинг сравнений и дубликатов.
+
 Также участвую в [Atoll](https://github.com/Ebullioscopic/Atoll) — Dynamic Island для macOS.
 
 ---
