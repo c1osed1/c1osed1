@@ -1,69 +1,65 @@
-<div align="center">
+# qsoul
 
-<a href="https://github.com/c1osed1">
-  <img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=700&size=32&duration=3200&pause=900&color=7DD3C7&center=true&vCenter=true&width=620&height=80&lines=hey%2C+i'm+qsoul;React+%C2%B7+TypeScript+%C2%B7+Swift;macOS+%C2%B7+web+%C2%B7+mobile" alt="qsoul" />
-</a>
+Разработчик из Москвы. Делаю веб, мобильные приложения и нативные штуки для macOS.
+Пишу на Swift, TypeScript и Go, люблю туннели и всякие эксперименты.
 
-**Developer based in Moscow.** I build products across web, mobile and macOS —
-React frontends, TypeScript APIs, and native macOS apps in Swift.
-
-[![Telegram](https://img.shields.io/badge/Telegram-qsoulmain-26A5E4?style=for-the-badge&logo=telegram&logoColor=white)](https://t.me/qsoulmain)
-[![GitHub](https://img.shields.io/badge/GitHub-c1osed1-181717?style=for-the-badge&logo=github&logoColor=white)](https://github.com/c1osed1)
-![Location](https://img.shields.io/badge/Moscow-0B0B0B?style=for-the-badge)
-
-<img src="https://komarev.com/ghpvc/?username=c1osed1&style=for-the-badge&color=7DD3C7&label=profile+views" alt="views" />
-
-</div>
+[![Telegram](https://img.shields.io/badge/Telegram-@qsoulmain-26A5E4?style=flat-square&logo=telegram&logoColor=white)](https://t.me/qsoulmain)
 
 ---
 
-### currently
+### Сейчас
 
-- 🧩 full-stack product work — React frontends, APIs and mobile (private)
-- 🏝️ contributing to **[Atoll](https://github.com/Ebullioscopic/Atoll)** — Dynamic Island for macOS
-- 🖥️ tinkering with native macOS apps in Swift
+- Продуктовая разработка: React, TypeScript API, мобильные приложения (приватно)
+- Нативные macOS-утилиты на Swift
+- Сетевые эксперименты на Go
 
 ---
 
-### selected projects
+### Проекты
 
-**Apple & native**
+**macOS / iOS**
 
-| project | what it is |
+| | |
 |---|---|
-| **[soundpulse](https://github.com/c1osed1/soundpulse)** | Native macOS menu bar player for Apple Music & Spotify — Liquid Glass |
-| **[konnectapp](https://github.com/c1osed1/konnectapp)** | iOS client |
-| **[MacBookDuo](https://github.com/c1osed1/MacBookDuo)** | MacBook lid-fold like iPhone Duo — Glass & Duo+ driven by the real hinge |
-| **[zapret-mac-discord-youtube](https://github.com/c1osed1/zapret-mac-discord-youtube)** | Zapret for Mac |
-| **[Atoll](https://github.com/Ebullioscopic/Atoll)** | Dynamic Island for macOS — upstream contribution |
+| [**FaceMac**](https://github.com/c1osed1/FaceMac) | Разблокировка Mac по лицу: смотришь на экран, пароль вводится сам. On-device, GPL-3.0 |
+| [**MacBookDuo**](https://github.com/c1osed1/MacBookDuo) | Складывание крышки MacBook как у iPhone Duo — по реальному шарниру |
+| [**soundpulse**](https://github.com/c1osed1/soundpulse) | Плеер для Apple Music и Spotify в menu bar, Liquid Glass |
+| [**lingo**](https://github.com/c1osed1/lingo) | Тексты песен из Spotify на iPhone и Mac, перевод EN↔RU |
+| [**zapret-mac-discord-youtube**](https://github.com/c1osed1/zapret-mac-discord-youtube) | Zapret для Mac |
 
-**web & product**
+**Сети и железо**
 
-| project | what it is |
+| | |
 |---|---|
-| **[kconnect-mobile](https://github.com/c1osed1/kconnect-mobile)** | Cross-platform client for the k-connect social network |
-| **[k-backend](https://github.com/c1osed1/k-backend)** | K-Connect backend — Node.js, Fastify + PostgreSQL |
-| **[multi-lanchat](https://github.com/c1osed1/multi-lanchat)** | Bridge between VK / Telegram / Max and LanChat (threaded chats) |
-| **[K-UserBot](https://github.com/c1osed1/K-UserBot)** | Auto-publishing bot for K-Connect |
-| **[LanSearch](https://github.com/c1osed1/LanSearch)** | Browser extension |
+| [**OpenFlux**](https://github.com/c1osed1/OpenFlux) | TCP-туннель со сменными транспортами |
+| [**pgtun**](https://github.com/c1osed1/pgtun) | SOCKS5/Shadowsocks поверх настоящей PostgreSQL (PoC) |
+| [**yapanel-web**](https://github.com/c1osed1/yapanel-web) | Веб-панель для Яндекс Станций с root по adb |
+| [**yandex-station-mini2-toolkit**](https://github.com/c1osed1/yandex-station-mini2-toolkit) | Root, SSH и AirPlay для Станции Mini 2 |
+| [**effusion**](https://github.com/c1osed1/effusion) | Интерактивный установщик OpenFlux + olcRTC |
 
-**playground**
+**Веб и боты**
 
-| project | what it is |
+| | |
 |---|---|
-| **[effusion](https://github.com/c1osed1/effusion)** | Interactive lab installer: OpenFlux + olcRTC (`curl \| bash`) |
-| **[meme10](https://github.com/c1osed1/meme10)** | Windows XP meme desktop. Open folders. Steal images. Regret nothing. |
+| [**kconnect-mobile**](https://github.com/c1osed1/kconnect-mobile) | Кроссплатформенный клиент соцсети K-Connect |
+| [**k-backend**](https://github.com/c1osed1/k-backend) | Бэкенд K-Connect: Fastify + PostgreSQL |
+| [**LanSearch**](https://github.com/c1osed1/LanSearch) | Расширение для браузера |
+| [**meme10**](https://github.com/c1osed1/meme10) | Мемный рабочий стол Windows XP |
 
 ---
 
-### stack
+### Open source
 
-<div align="center">
+**[Telegram для macOS](https://github.com/TelegramMessenger/telegram-macos)** — [мои смёрженные PR](https://github.com/TelegramMessenger/telegram-macos/pulls?q=is%3Apr+author%3Ac1osed1+is%3Amerged): детекция дат и ссылок, парсинг HLS-плейлистов, истории, окна звонков и PiP, рефакторинг сравнений и дубликатов.
 
-<img src="https://skillicons.dev/icons?i=react,ts,js,nodejs,dart,flutter,swift,postgres,docker,python,figma,git&theme=dark" alt="stack" />
-
-</div>
+Также участвую в [Atoll](https://github.com/Ebullioscopic/Atoll) — Dynamic Island для macOS.
 
 ---
 
-<div align="center"><sub>always shipping something · <a href="https://t.me/qsoulmain">@qsoulmain</a></sub></div>
+### Стек
+
+Swift · TypeScript · React · Node.js · Go · Python · PostgreSQL · Docker · Dart/Flutter
+
+---
+
+Пишите: [@qsoulmain](https://t.me/qsoulmain)
